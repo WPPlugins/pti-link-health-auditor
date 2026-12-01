@@ -1,0 +1,1008 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR PTI WebTech
+# This file is distributed under the same license as the PTI Link Health Auditor package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PTI Link Health Auditor 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.ptiwebtech.com/\n"
+"POT-Creation-Date: 2026-11-27 12:37+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-ptiwebtech2025-lha-admin.php:75 admin/views/dashboard.php:28
+#: admin/views/dashboard.php:38
+msgid "PTI Link Health Auditor"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:76
+msgid "Link Health Auditor"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:129
+msgid "Discovering URLs..."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:130
+#: admin/views/dashboard.php:131
+msgid "Discover URLs"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:131
+msgid "Discover Next Batch"
+msgstr ""
+
+#. translators: %d: number of URL references discovered
+#: includes/class-ptiwebtech2025-lha-admin.php:133
+#, php-format
+msgid "Discovery complete. Discovered %d URL references."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:134
+msgid "Verifying URLs..."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:135
+#: admin/views/dashboard.php:137
+msgid "Verify Discovered URLs"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:136
+msgid "Re-Verify All URLs"
+msgstr ""
+
+#. translators: 1: current batch number, 2: total batches
+#: includes/class-ptiwebtech2025-lha-admin.php:138
+#, php-format
+msgid "Verifying batch %1$d of %2$d..."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:139
+msgid "Verification complete."
+msgstr ""
+
+#. translators: 1: working count, 2: redirects count, 3: broken count
+#: includes/class-ptiwebtech2025-lha-admin.php:141
+#, php-format
+msgid "Verification complete: %1$d working, %2$d redirects, %3$d broken."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:142
+msgid "No valid web URLs available for verification."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:143
+msgid "Status: Verified"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:144
+#: admin/views/dashboard.php:329
+msgid "Status: Unchecked"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:145
+msgid "All discovered URLs have been verified."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:146
+#: admin/views/dashboard.php:327
+msgid "Click Verify Discovered URLs to check live HTTP status."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:147
+msgid "Checking..."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:148
+msgid "Check"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:149
+msgid "Recheck"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:150
+msgid "An error occurred while processing. Please try again."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:151
+msgid "No URLs were found in the scanned content."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:152
+msgid "No references match your current filter."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:153
+msgid "Showing"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:154
+msgid "of"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:155
+msgid "items"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:156
+#: admin/views/dashboard.php:417
+msgid "« Previous"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:157
+#: admin/views/dashboard.php:421
+msgid "Next »"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:158
+msgid "Page"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:159
+#: admin/views/dashboard.php:342
+msgid "All URL Types"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:160
+msgid "All Statuses"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:161
+#: admin/views/dashboard.php:296
+msgid "Unchecked"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:162
+msgid "Placeholder (#)"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:163
+#: admin/views/dashboard.php:243
+msgid "Non-Web / Ignored"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:164
+msgid "Repair"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:165
+#: admin/views/dashboard.php:494
+msgid "Update Link"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:166
+msgid "Unlink"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:167
+msgid "Edit"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:168
+#: admin/views/dashboard.php:435
+msgid "Repair Link URL"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:169
+msgid "Please enter a valid replacement URL."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:170
+msgid ""
+"Are you sure you want to unlink this link? The anchor text will remain "
+"intact in the post content."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:171
+msgid ""
+"Are you sure you want to unlink this URL across all posts? The anchor text "
+"will remain intact."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:172
+msgid "Saving..."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:173
+msgid "Link repaired successfully."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:174
+msgid "Link removed successfully."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:175
+msgid "Apply Redirect Target"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:176
+msgid "Repair All"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:177
+msgid "Unlink All"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:178
+msgid "Unlinked"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:179
+msgid "Repaired"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:180
+#: admin/views/dashboard.php:143
+msgid "Background Scan"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:181
+msgid "Running Background Scan..."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:182
+msgid "Initializing background scan..."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:183
+msgid "Starting automated scan..."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:184
+msgid "Scan paused by user."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:185
+#: includes/class-ptiwebtech2025-lha-scanner.php:295
+msgid "Resuming scan..."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:186
+msgid "Background scan cancelled."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:187
+msgid "Pause Scan"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:188
+msgid "Resume Scan"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:189
+msgid "Cancel Scan"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:190
+msgid ""
+"Are you sure you want to clear all stored link data from the database? This "
+"cannot be undone."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:191
+msgid "All persistent link records have been cleared."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:192
+msgid "Scan settings saved successfully."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:193 admin/views/dashboard.php:55
+msgid "Never"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:218
+#: includes/class-ptiwebtech2025-lha-admin.php:263
+#: includes/class-ptiwebtech2025-lha-admin.php:325
+#: includes/class-ptiwebtech2025-lha-admin.php:359
+#: includes/class-ptiwebtech2025-lha-admin.php:405
+#: includes/class-ptiwebtech2025-lha-admin.php:446
+#: includes/class-ptiwebtech2025-lha-admin.php:495
+#: includes/class-ptiwebtech2025-lha-admin.php:546
+#: includes/class-ptiwebtech2025-lha-admin.php:578
+#: includes/class-ptiwebtech2025-lha-admin.php:609
+#: includes/class-ptiwebtech2025-lha-admin.php:636
+#: includes/class-ptiwebtech2025-lha-admin.php:659
+#: includes/class-ptiwebtech2025-lha-admin.php:678
+#: includes/class-ptiwebtech2025-lha-admin.php:697
+#: includes/class-ptiwebtech2025-lha-admin.php:716
+#: includes/class-ptiwebtech2025-lha-admin.php:740
+msgid "You do not have sufficient permissions to access this feature."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:247
+#: admin/class-ptiwebtech2025-lha-admin-page.php:97
+msgid "A processing error occurred during content discovery."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:270
+msgid "No URLs provided for verification."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:299
+msgid "No valid URLs found in verification request."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:309
+msgid "An error occurred while verifying URLs."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:333
+msgid "URL is missing or invalid."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:343
+msgid "An error occurred while verifying the URL."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:370
+msgid "Post ID, old URL, and new URL are required."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:389
+msgid "An error occurred while repairing the link."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:415
+msgid "Post ID and target URL are required."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:430
+msgid "An error occurred while unlinking the URL."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:461
+msgid "Old URL and new URL are required."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:479
+msgid "An error occurred during bulk repair."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:509
+msgid "Target URL is required."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:524
+msgid "An error occurred during bulk unlinking."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-admin.php:772
+msgid "Settings saved successfully."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-repair.php:98
+#: includes/class-ptiwebtech2025-lha-link-repair.php:206
+msgid "Invalid post ID provided."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-repair.php:106
+msgid "The old URL cannot be empty."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-repair.php:114
+msgid "The new URL cannot be empty. To remove the link, use the Unlink action."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-repair.php:122
+#: includes/class-ptiwebtech2025-lha-link-repair.php:303
+msgid "The replacement URL must be a valid HTTP, HTTPS, or relative path URL."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-repair.php:132
+#: includes/class-ptiwebtech2025-lha-link-repair.php:223
+msgid "You do not have permission to edit this post."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-repair.php:141
+#: includes/class-ptiwebtech2025-lha-link-repair.php:232
+msgid "The requested post does not exist."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-repair.php:152
+msgid "No matching URL occurrences were found in the post content."
+msgstr ""
+
+#. translators: 1: replacement count, 2: post title
+#: includes/class-ptiwebtech2025-lha-link-repair.php:183
+#, php-format
+msgid "Successfully replaced %1$d link occurrence(s) in \"%2$s\"."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-repair.php:214
+msgid "The target URL cannot be empty."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-repair.php:243
+msgid "No matching anchor links were found to unlink."
+msgstr ""
+
+#. translators: 1: unlinked count, 2: post title
+#: includes/class-ptiwebtech2025-lha-link-repair.php:272
+#, php-format
+msgid "Successfully unlinked %1$d link(s) in \"%2$s\"."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-repair.php:296
+msgid "Old and new URLs must not be empty."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-repair.php:320
+#: includes/class-ptiwebtech2025-lha-link-repair.php:383
+msgid "No posts found containing this URL."
+msgstr ""
+
+#. translators: 1: total replacements count, 2: number of posts updated
+#: includes/class-ptiwebtech2025-lha-link-repair.php:345
+#, php-format
+msgid ""
+"Bulk repair completed: replaced %1$d link occurrence(s) across %2$d post(s)."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-repair.php:367
+msgid "Target URL cannot be empty."
+msgstr ""
+
+#. translators: 1: total unlinked count, 2: number of posts updated
+#: includes/class-ptiwebtech2025-lha-link-repair.php:408
+#, php-format
+msgid "Bulk unlink completed: removed %1$d link(s) across %2$d post(s)."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:118
+msgid "URL is empty or does not use HTTP/HTTPS protocol."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:126
+msgid "URL could not be parsed into a valid host structure."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:134
+msgid "Only HTTP and HTTPS URLs are permitted for verification."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:141
+msgid "URLs containing embedded credentials are not permitted."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:148
+msgid "URL was rejected as unsafe for outbound HTTP requests."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:167
+msgid "Requests to internal or loopback hostnames are blocked for security."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:175
+msgid ""
+"Requests to private, loopback, or reserved IP addresses are blocked for "
+"security."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:185
+msgid ""
+"Target host resolves to a private or reserved IP address and was blocked for "
+"security."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:228
+msgid "Invalid or Unsafe URL"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:321
+msgid "Unsafe Redirect Blocked"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:336
+msgid "Redirect Loop Detected"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:343
+msgid "The URL redirected in an infinite loop."
+msgstr ""
+
+#. translators: %d: maximum redirect count
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:379
+#, php-format
+msgid "Too Many Redirects (>%d hops)"
+msgstr ""
+
+#. translators: 1: initial redirect code, 2: final broken code
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:387
+#, php-format
+msgid "Redirect (%1$d) → Broken (%2$d)"
+msgstr ""
+
+#. translators: 1: redirect code, 2: destination code
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:395
+#, php-format
+msgid "Redirect (%1$d) → %2$d"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:491
+msgid "Connection Timed Out"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:498
+msgid "SSL Certificate Error"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:505
+msgid "DNS Resolution Failure"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:512
+msgid "Connection Refused"
+msgstr ""
+
+#. translators: %s: error message
+#: includes/class-ptiwebtech2025-lha-link-verifier.php:520
+#, php-format
+msgid "Network Error: %s"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-plugin.php:573
+msgid "PTI Link Health Auditor requires PHP 7.4 or higher."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-plugin.php:574
+#: includes/class-ptiwebtech2025-lha-plugin.php:584
+msgid "Plugin Activation Error"
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-plugin.php:583
+msgid "PTI Link Health Auditor requires WordPress 6.4 or higher."
+msgstr ""
+
+#. translators: 1: total eligible posts
+#: includes/class-ptiwebtech2025-lha-scanner.php:253
+#, php-format
+msgid "Starting content discovery for %d published posts..."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-scanner.php:273
+msgid "Scan paused by administrator."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-scanner.php:310
+msgid "Scan cancelled."
+msgstr ""
+
+#. translators: 1: current page, 2: total pages, 3: scanned count, 4: total count
+#: includes/class-ptiwebtech2025-lha-scanner.php:356
+#, php-format
+msgid "Discovered batch %1$d of %2$d (%3$d of %4$d posts processed)..."
+msgstr ""
+
+#. translators: 1: total URLs to verify
+#: includes/class-ptiwebtech2025-lha-scanner.php:378
+#, php-format
+msgid "Content discovery complete. Beginning verification of %d unique URLs..."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-scanner.php:389
+msgid "Content discovery completed successfully."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-scanner.php:399
+msgid "An error occurred during content discovery."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-scanner.php:428
+msgid "All discovered URLs have been verified successfully."
+msgstr ""
+
+#. translators: 1: verified count
+#: includes/class-ptiwebtech2025-lha-scanner.php:455
+#, php-format
+msgid "Verification complete! Checked %d URLs."
+msgstr ""
+
+#. translators: 1: verified count, 2: total count, 3: remaining count
+#: includes/class-ptiwebtech2025-lha-scanner.php:466
+#, php-format
+msgid "Verified %1$d of %2$d URLs (%3$d remaining)..."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-url-normalizer.php:85
+msgid "Empty or placeholder URL."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-url-normalizer.php:94
+msgid "Fragment-only anchor on page (non-HTTP target)."
+msgstr ""
+
+#. translators: %s: scheme name
+#: includes/class-ptiwebtech2025-lha-url-normalizer.php:106
+#, php-format
+msgid "Non-web scheme \"%s\" ignored for HTTP discovery."
+msgstr ""
+
+#: includes/class-ptiwebtech2025-lha-url-normalizer.php:121
+msgid "Could not parse URL into valid web host structure."
+msgstr ""
+
+#. translators: %s: scheme name
+#: includes/class-ptiwebtech2025-lha-url-normalizer.php:132
+#, php-format
+msgid ""
+"Unsupported scheme \"%s\". Only HTTP and HTTPS are valid for web link "
+"checking."
+msgstr ""
+
+#: admin/class-ptiwebtech2025-lha-admin-page.php:83
+msgid "Security check failed. Please refresh and try again."
+msgstr ""
+
+#: admin/class-ptiwebtech2025-lha-admin-page.php:140
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: admin/views/dashboard.php:42
+msgid ""
+"Discover, verify, and repair broken links, 404s, and redirects across your "
+"WordPress site."
+msgstr ""
+
+#: admin/views/dashboard.php:51
+msgid "Database Storage:"
+msgstr ""
+
+#: admin/views/dashboard.php:51
+msgid "Active"
+msgstr ""
+
+#: admin/views/dashboard.php:55
+msgid "Last Scan:"
+msgstr ""
+
+#: admin/views/dashboard.php:59
+msgid "Schedule:"
+msgstr ""
+
+#: admin/views/dashboard.php:69
+msgid ""
+"External Requests & Privacy Notice: When verifying links, your WordPress "
+"server sends outbound HTTP HEAD/GET requests directly to each discovered URL "
+"(and any redirect targets) to read HTTP status codes. Remote servers receive "
+"your server IP address, the requested URL, and standard HTTP headers (User-"
+"Agent and Accept). All scan results are stored locally in your WordPress "
+"database; no telemetry is sent to plugin authors."
+msgstr ""
+
+#: admin/views/dashboard.php:94
+msgid "Discovery Batch Size"
+msgstr ""
+
+#: admin/views/dashboard.php:97
+msgid "25 records"
+msgstr ""
+
+#: admin/views/dashboard.php:98
+msgid "50 records (Recommended)"
+msgstr ""
+
+#: admin/views/dashboard.php:99
+msgid "100 records"
+msgstr ""
+
+#: admin/views/dashboard.php:105
+msgid "Verify Batch Size (HTTP)"
+msgstr ""
+
+#: admin/views/dashboard.php:108
+msgid "5 URLs / batch (Safe)"
+msgstr ""
+
+#: admin/views/dashboard.php:109
+msgid "10 URLs / batch"
+msgstr ""
+
+#: admin/views/dashboard.php:110
+msgid "20 URLs / batch"
+msgstr ""
+
+#: admin/views/dashboard.php:115
+msgid "Eligible Content Scope"
+msgstr ""
+
+#. translators: 1: eligible post types, 2: total eligible post count
+#: admin/views/dashboard.php:120
+#, php-format
+msgid "%1$s (%2$d published)"
+msgstr ""
+
+#: admin/views/dashboard.php:141
+msgid "Runs full discovery and verification automatically in the background."
+msgstr ""
+
+#: admin/views/dashboard.php:147 admin/views/dashboard.php:508
+msgid "Scan & Schedule Settings"
+msgstr ""
+
+#: admin/views/dashboard.php:147
+msgid "Scan Settings"
+msgstr ""
+
+#: admin/views/dashboard.php:149
+msgid "Clear All Stored Data"
+msgstr ""
+
+#: admin/views/dashboard.php:149
+msgid "Clear All Data"
+msgstr ""
+
+#: admin/views/dashboard.php:158
+msgid "Background Scan Active..."
+msgstr ""
+
+#: admin/views/dashboard.php:162
+msgid "Pause"
+msgstr ""
+
+#: admin/views/dashboard.php:165
+msgid "Resume"
+msgstr ""
+
+#: admin/views/dashboard.php:168 admin/views/dashboard.php:490
+#: admin/views/dashboard.php:575
+msgid "Cancel"
+msgstr ""
+
+#: admin/views/dashboard.php:178
+msgid "Processing..."
+msgstr ""
+
+#: admin/views/dashboard.php:207
+msgid "Records Processed"
+msgstr ""
+
+#: admin/views/dashboard.php:219
+msgid "URL References Extracted"
+msgstr ""
+
+#: admin/views/dashboard.php:231
+msgid "Unique URLs"
+msgstr ""
+
+#: admin/views/dashboard.php:256
+msgid "Working (200 OK)"
+msgstr ""
+
+#: admin/views/dashboard.php:266
+msgid "Broken (404 / 5xx)"
+msgstr ""
+
+#: admin/views/dashboard.php:276
+msgid "Redirects (301 / 302)"
+msgstr ""
+
+#: admin/views/dashboard.php:286
+msgid "Warnings (403 / SSL)"
+msgstr ""
+
+#: admin/views/dashboard.php:308
+msgid "Discover Next Batch »"
+msgstr ""
+
+#: admin/views/dashboard.php:317
+msgid "Discovered References"
+msgstr ""
+
+#: admin/views/dashboard.php:321
+msgid "Unique URL Inventory"
+msgstr ""
+
+#: admin/views/dashboard.php:337
+msgid "Search URL, post title, anchor, or status..."
+msgstr ""
+
+#: admin/views/dashboard.php:340
+msgid "Filter by URL Type"
+msgstr ""
+
+#: admin/views/dashboard.php:343
+msgid "Anchor Links (<a>)"
+msgstr ""
+
+#: admin/views/dashboard.php:344
+msgid "Image Sources (<img>)"
+msgstr ""
+
+#: admin/views/dashboard.php:345
+msgid "Responsive Candidates (srcset)"
+msgstr ""
+
+#: admin/views/dashboard.php:349
+msgid "Filter by HTTP Status"
+msgstr ""
+
+#: admin/views/dashboard.php:351
+msgid "All HTTP Statuses"
+msgstr ""
+
+#: admin/views/dashboard.php:352
+msgid "Broken Only (404/5xx)"
+msgstr ""
+
+#: admin/views/dashboard.php:353
+msgid "Redirects Only (301/302)"
+msgstr ""
+
+#: admin/views/dashboard.php:354
+msgid "Working Only (200 OK)"
+msgstr ""
+
+#: admin/views/dashboard.php:355
+msgid "Warnings (403/Timeout/SSL)"
+msgstr ""
+
+#: admin/views/dashboard.php:356
+msgid "Unchecked Only"
+msgstr ""
+
+#: admin/views/dashboard.php:368
+msgid "Source Post / Page"
+msgstr ""
+
+#: admin/views/dashboard.php:369
+msgid "Type"
+msgstr ""
+
+#: admin/views/dashboard.php:370
+msgid "Extracted URL"
+msgstr ""
+
+#: admin/views/dashboard.php:371
+msgid "Anchor / Alt Text"
+msgstr ""
+
+#: admin/views/dashboard.php:372 admin/views/dashboard.php:395
+msgid "HTTP Status"
+msgstr ""
+
+#: admin/views/dashboard.php:373
+msgid "Actions"
+msgstr ""
+
+#: admin/views/dashboard.php:379 admin/views/dashboard.php:404
+msgid "Click \"Discover URLs\" above to scan published WordPress content."
+msgstr ""
+
+#: admin/views/dashboard.php:393
+msgid "Normalized Comparison Key"
+msgstr ""
+
+#: admin/views/dashboard.php:394
+msgid "Types"
+msgstr ""
+
+#: admin/views/dashboard.php:396
+msgid "Occurrences"
+msgstr ""
+
+#: admin/views/dashboard.php:397
+msgid "Posts"
+msgstr ""
+
+#: admin/views/dashboard.php:398
+msgid "Source Posts / Actions"
+msgstr ""
+
+#: admin/views/dashboard.php:437 admin/views/dashboard.php:510
+msgid "Close"
+msgstr ""
+
+#: admin/views/dashboard.php:446
+msgid "Target Scope:"
+msgstr ""
+
+#: admin/views/dashboard.php:450
+msgid "Current URL:"
+msgstr ""
+
+#: admin/views/dashboard.php:454
+msgid "Redirect Target:"
+msgstr ""
+
+#: admin/views/dashboard.php:458
+msgid "Use Target"
+msgstr ""
+
+#: admin/views/dashboard.php:472
+msgid "New Replacement URL:"
+msgstr ""
+
+#: admin/views/dashboard.php:476
+msgid ""
+"Enter the valid replacement URL. WordPress post content and block comments "
+"will be updated safely."
+msgstr ""
+
+#: admin/views/dashboard.php:485
+msgid "Unlink (Remove Link)"
+msgstr ""
+
+#: admin/views/dashboard.php:517
+msgid "Automated Scan Frequency (WP-Cron):"
+msgstr ""
+
+#: admin/views/dashboard.php:520
+msgid "Manual Only (Disabled)"
+msgstr ""
+
+#: admin/views/dashboard.php:521
+msgid "Once Hourly"
+msgstr ""
+
+#: admin/views/dashboard.php:522
+msgid "Twice Daily"
+msgstr ""
+
+#: admin/views/dashboard.php:523
+msgid "Once Daily"
+msgstr ""
+
+#: admin/views/dashboard.php:524
+msgid "Once Weekly"
+msgstr ""
+
+#: admin/views/dashboard.php:527
+msgid ""
+"Scheduled scans run automatically via WordPress WP-Cron and persist results "
+"to the database."
+msgstr ""
+
+#: admin/views/dashboard.php:533
+msgid "Content Discovery Batch Size:"
+msgstr ""
+
+#: admin/views/dashboard.php:536 admin/views/dashboard.php:538
+msgid "posts per batch"
+msgstr ""
+
+#: admin/views/dashboard.php:537
+msgid "posts per batch (Recommended)"
+msgstr ""
+
+#: admin/views/dashboard.php:544
+msgid "HTTP Verification Micro-Batch Size:"
+msgstr ""
+
+#: admin/views/dashboard.php:547
+msgid "URLs per batch (Safe / Shared Hosts)"
+msgstr ""
+
+#: admin/views/dashboard.php:548
+msgid "URLs per batch (Recommended)"
+msgstr ""
+
+#: admin/views/dashboard.php:549
+msgid "URLs per batch"
+msgstr ""
+
+#: admin/views/dashboard.php:555
+msgid "HTTP Connection Timeout (seconds):"
+msgstr ""
+
+#: admin/views/dashboard.php:559
+msgid ""
+"Maximum seconds to wait for a remote server before declaring a timeout "
+"warning."
+msgstr ""
+
+#: admin/views/dashboard.php:566
+msgid "Automatically verify HTTP link status after discovery completes"
+msgstr ""
+
+#: admin/views/dashboard.php:579
+msgid "Save Settings"
+msgstr ""

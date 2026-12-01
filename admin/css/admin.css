@@ -1,0 +1,1479 @@
+/**
+ * PTI Link Health Auditor - Admin Styles
+ *
+ * @package PTI_Link_Health_Auditor
+ */
+
+.lha-wrap {
+	margin: 20px 20px 0 2px;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+	color: #1e1e1e;
+}
+
+/* Scope-wide reset to insulate against theme and 3rd-party plugin style leaks */
+.lha-wrap,
+.lha-wrap *,
+.lha-wrap *::before,
+.lha-wrap *::after {
+	box-sizing: border-box;
+}
+
+/* Global Dashicons normalization within LHA so no theme or core version can misalign icons */
+.lha-wrap .dashicons {
+	font-family: dashicons !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	vertical-align: middle !important;
+	line-height: 1 !important;
+	text-decoration: none !important;
+	speak: never;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.lha-wrap .dashicons::before {
+	font-family: dashicons !important;
+	display: inline-block !important;
+	line-height: 1 !important;
+	vertical-align: middle !important;
+	text-align: center !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+/* Protect button typography from aggressive theme text-transform / letter-spacing leaks */
+.wp-core-ui .lha-wrap button,
+.wp-core-ui .lha-wrap .button {
+	text-transform: none !important;
+	letter-spacing: normal !important;
+	font-family: inherit !important;
+}
+
+/* WordPress Admin Notices Anchor */
+.lha-wrap .wp-header-end {
+	visibility: hidden;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	height: 0;
+	display: block;
+}
+
+/* Ensure WordPress notices stay upside above the plugin header with clean margins */
+.lha-wrap > .notice,
+.lha-wrap > .updated,
+.lha-wrap > .error,
+.lha-wrap > div.notice {
+	margin: 10px 0 15px 0 !important;
+	clear: both;
+}
+
+/* Header */
+.lha-header {
+	clear: both;
+	margin-top: 10px;
+	margin-bottom: 20px;
+}
+
+.lha-header-main {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 15px;
+}
+
+.lha-logo-area {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.lha-header-icon {
+	font-size: 36px;
+	width: 36px;
+	height: 36px;
+	color: #2271b1;
+}
+
+.lha-title-group .lha-title {
+	margin: 0;
+	font-size: 24px;
+	font-weight: 600;
+	line-height: 1.3;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.lha-version-badge {
+	font-size: 12px;
+	font-weight: 600;
+	color: #2271b1;
+	background: #f0f6fc;
+	border: 1px solid #cce5ff;
+	padding: 2px 8px;
+	border-radius: 12px;
+}
+
+.lha-subtitle {
+	margin: 4px 0 0;
+	color: #646970;
+	font-size: 13px;
+}
+
+/* Notice Banner */
+.lha-notice-banner {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	background: #f6f7f7;
+	border-left: 4px solid #2271b1;
+	padding: 12px 16px;
+	border-radius: 4px;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.lha-notice-icon .dashicons {
+	color: #2271b1;
+	font-size: 20px;
+}
+
+/* Card */
+.lha-card {
+	background: #ffffff;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+	margin-bottom: 20px;
+	overflow: hidden;
+}
+
+.lha-card-body {
+	padding: 20px;
+}
+
+/* Control Panel */
+.lha-controls-grid {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 18px;
+}
+
+.lha-control-item {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.lha-label {
+	font-size: 12px;
+	font-weight: 600;
+	color: #50575e;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+.lha-select {
+	min-width: 200px;
+	height: 38px;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	padding: 0 10px;
+	font-size: 13px;
+	background-color: #fff;
+}
+
+.lha-pill {
+	display: inline-block;
+	background: #f0f0f1;
+	padding: 8px 12px;
+	border-radius: 4px;
+	font-size: 13px;
+	font-weight: 500;
+	color: #2c3338;
+}
+
+.lha-control-actions {
+	margin-left: auto;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.lha-action-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	height: 42px !important;
+	padding: 0 18px !important;
+	font-size: 13px !important;
+	font-weight: 600 !important;
+	cursor: pointer;
+}
+
+.lha-action-btn .dashicons {
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	font-size: 18px !important;
+	width: 18px !important;
+	height: 18px !important;
+	line-height: 18px !important;
+	vertical-align: middle !important;
+	color: inherit !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	flex-shrink: 0;
+}
+
+#lha-btn-discover .dashicons {
+	color: #ffffff !important;
+}
+
+#lha-btn-verify .dashicons {
+	color: #2271b1 !important;
+}
+
+#lha-btn-verify:disabled .dashicons {
+	color: #a7aaad !important;
+}
+
+.lha-btn-highlight .dashicons {
+	color: #ffffff !important;
+}
+
+.lha-spinner {
+	display: none;
+	width: 16px;
+	height: 16px;
+	border: 2px solid rgba(255, 255, 255, 0.4);
+	border-top-color: #ffffff;
+	border-radius: 50%;
+	animation: lha-spin 0.8s linear infinite;
+}
+
+.lha-loading .lha-spinner {
+	display: inline-block;
+}
+
+.lha-loading .dashicons {
+	display: none;
+}
+
+@keyframes lha-spin {
+	to { transform: rotate(360deg); }
+}
+
+/* Verification Progress Area */
+.lha-verify-progress-area {
+	margin-top: 18px;
+	padding-top: 16px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.lha-progress-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 8px;
+	font-size: 13px;
+	font-weight: 500;
+}
+
+.lha-progress-title {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	color: #2271b1;
+}
+
+.lha-progress-stats {
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.lha-progress-track {
+	width: 100%;
+	height: 10px;
+	background: #e0e0e0;
+	border-radius: 6px;
+	overflow: hidden;
+}
+
+.lha-progress-fill {
+	height: 100%;
+	background: linear-gradient(90deg, #2271b1, #72aee6);
+	transition: width 0.3s ease;
+}
+
+/* Status Message */
+.lha-status-message {
+	padding: 12px 16px;
+	margin-bottom: 20px;
+	border-radius: 4px;
+	font-size: 13px;
+	font-weight: 500;
+}
+
+.lha-status-message.lha-status-info {
+	background: #f0f6fc;
+	border-left: 4px solid #72aee6;
+	color: #1a446c;
+}
+
+.lha-status-message.lha-status-success {
+	background: #edfaef;
+	border-left: 4px solid #00a32a;
+	color: #135e26;
+}
+
+.lha-status-message.lha-status-error {
+	background: #fcf0f1;
+	border-left: 4px solid #d63638;
+	color: #8a1f21;
+}
+
+/* Metrics Grid */
+.lha-metrics-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 14px;
+	margin-bottom: 16px;
+}
+
+.lha-verification-metrics {
+	margin-bottom: 20px;
+}
+
+.lha-metric-card {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 14px 16px;
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.lha-metric-card-status {
+	cursor: pointer;
+	transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.lha-metric-card-status:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+	border-color: #2271b1;
+}
+
+.lha-metric-icon {
+	width: 44px;
+	height: 44px;
+	border-radius: 8px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+.lha-metric-icon .dashicons {
+	font-size: 24px !important;
+	width: 24px !important;
+	height: 24px !important;
+	line-height: 1 !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+}
+
+.lha-metric-icon-blue {
+	background: #e7f3ff;
+	color: #2271b1;
+}
+
+.lha-metric-icon-indigo {
+	background: #efeefa;
+	color: #5d50c6;
+}
+
+.lha-metric-icon-purple {
+	background: #f4eefa;
+	color: #7b4ac9;
+}
+
+.lha-metric-icon-green {
+	background: #eef7ee;
+	color: #135e26;
+}
+
+.lha-metric-icon-amber {
+	background: #fcf4e6;
+	color: #996800;
+}
+
+.lha-metric-icon-red {
+	background: #fcf0f1;
+	color: #d63638;
+}
+
+.lha-metric-icon-grey {
+	background: #f0f0f1;
+	color: #646970;
+}
+
+.lha-metric-info {
+	display: flex;
+	flex-direction: column;
+}
+
+.lha-metric-number {
+	font-size: 22px;
+	font-weight: 700;
+	color: #1d2327;
+	line-height: 1.1;
+}
+
+.lha-metric-label {
+	font-size: 12px;
+	color: #646970;
+	margin-top: 4px;
+}
+
+/* Batch Indicator */
+.lha-batch-indicator {
+	background: #f0f6fc;
+	border: 1px solid #cce5ff;
+	border-radius: 6px;
+	padding: 12px 16px;
+	margin-bottom: 20px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.lha-batch-progress-text {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 13px;
+	color: #1a446c;
+	font-weight: 500;
+}
+
+/* Table Card Header */
+.lha-table-card .lha-card-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 12px 16px;
+	background: #fafafa;
+	border-bottom: 1px solid #c3c4c7;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.lha-tabs-group {
+	display: flex;
+	gap: 6px;
+}
+
+.lha-tab-btn {
+	background: transparent;
+	border: 1px solid transparent;
+	padding: 6px 14px;
+	border-radius: 4px;
+	font-size: 13px;
+	font-weight: 600;
+	color: #50575e;
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	transition: all 0.15s ease-in-out;
+}
+
+.lha-tab-btn:hover {
+	color: #2271b1;
+	background: #f0f0f1;
+}
+
+.lha-tab-btn.lha-tab-active {
+	background: #ffffff;
+	border-color: #c3c4c7;
+	color: #1d2327;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.lha-tab-count {
+	background: #e0e0e0;
+	color: #3c434a;
+	font-size: 11px;
+	padding: 1px 6px;
+	border-radius: 10px;
+}
+
+.lha-tab-active .lha-tab-count {
+	background: #2271b1;
+	color: #ffffff;
+}
+
+/* Status Pill */
+.lha-status-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	padding: 4px 10px;
+	border-radius: 12px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.3px;
+}
+
+.lha-status-unverified {
+	background: #fff8e5;
+	border: 1px solid #f0b849;
+	color: #8c5d00;
+}
+
+.lha-status-verified {
+	background: #edfaef;
+	border: 1px solid #00a32a;
+	color: #135e26;
+}
+
+/* Filter Bar */
+.lha-filter-bar {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 12px 16px;
+	background: #ffffff;
+	border-bottom: 1px solid #f0f0f1;
+	flex-wrap: wrap;
+}
+
+.lha-filter-search {
+	position: relative;
+	flex: 1;
+	min-width: 240px;
+}
+
+.lha-filter-search .dashicons {
+	position: absolute;
+	left: 10px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: #8c8f94;
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	line-height: 16px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 2;
+	pointer-events: none;
+}
+
+.lha-filter-search input[type="search"] {
+	position: relative;
+	z-index: 1;
+	width: 100%;
+	padding-left: 32px;
+	height: 32px;
+	border-radius: 4px;
+	border-color: #8c8f94;
+}
+
+.lha-filter-stats {
+	margin-left: auto;
+	font-size: 12px;
+	color: #646970;
+}
+
+/* Table */
+.lha-table-responsive {
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+	width: 100%;
+	scroll-behavior: smooth;
+}
+
+.lha-data-table {
+	border: none;
+	box-shadow: none;
+	width: 100%;
+	margin: 0;
+	border-collapse: collapse;
+}
+
+.lha-data-table th {
+	font-size: 12px;
+	font-weight: 600;
+	color: #2c3338;
+	padding: 12px 14px;
+	background: #f6f7f7;
+	border-bottom: 1px solid #dcdcde;
+	white-space: nowrap;
+}
+
+.lha-data-table td {
+	padding: 10px 14px;
+	vertical-align: middle;
+	font-size: 13px;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+/* Column Widths & Min-Widths to prevent content truncation */
+.lha-col-source { width: 22%; min-width: 170px; }
+.lha-col-type { width: 8%; min-width: 80px; text-align: center; }
+.lha-col-url { width: 27%; min-width: 220px; word-break: break-all; }
+.lha-col-anchor { width: 14%; min-width: 120px; word-break: break-word; }
+.lha-col-http-status { width: 13%; min-width: 130px; }
+.lha-col-actions { width: 16%; min-width: 170px; text-align: right; }
+
+.lha-col-unique-key { width: 30%; min-width: 240px; word-break: break-all; }
+.lha-col-types { width: 10%; min-width: 90px; text-align: center; }
+.lha-col-http-status { width: 14%; min-width: 130px; }
+.lha-col-count { width: 8%; min-width: 70px; text-align: center; }
+.lha-col-posts-count { width: 8%; min-width: 70px; text-align: center; }
+.lha-col-details { width: 30%; min-width: 210px; }
+
+/* URL Type Badges */
+.lha-type-badge {
+	display: inline-block;
+	padding: 2px 7px;
+	border-radius: 4px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+}
+
+.lha-type-anchor {
+	background: #e7f3ff;
+	color: #185a9d;
+	border: 1px solid #cce5ff;
+}
+
+.lha-type-image {
+	background: #eef7ee;
+	color: #135e26;
+	border: 1px solid #c3e6cb;
+}
+
+.lha-type-srcset {
+	background: #efeefa;
+	color: #5d50c6;
+	border: 1px solid #d6d2f5;
+}
+
+.lha-type-other {
+	background: #f0f0f1;
+	color: #50575e;
+	border: 1px solid #dcdcde;
+}
+
+/* HTTP Status Badges */
+.lha-status-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 2px 8px;
+	border-radius: 4px;
+	font-size: 11px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.lha-status-badge .dashicons {
+	font-size: 14px;
+	width: 14px;
+	height: 14px;
+}
+
+.lha-status-working {
+	background: #edfaef;
+	border: 1px solid #c3e6cb;
+	color: #135e26;
+}
+
+.lha-status-broken {
+	background: #fcf0f1;
+	border: 1px solid #f5c6cb;
+	color: #d63638;
+}
+
+.lha-status-redirect {
+	background: #e7f3ff;
+	border: 1px solid #b8daff;
+	color: #0c5460;
+}
+
+.lha-status-warning {
+	background: #fff8e5;
+	border: 1px solid #ffeeba;
+	color: #856404;
+}
+
+.lha-status-unchecked {
+	background: #f0f0f1;
+	border: 1px solid #dcdcde;
+	color: #646970;
+}
+
+.lha-status-checking {
+	background: #f0f6fc;
+	border: 1px solid #72aee6;
+	color: #2271b1;
+}
+
+.lha-latency-label {
+	font-size: 10px;
+	color: #8c8f94;
+	margin-left: 3px;
+	font-weight: normal;
+}
+
+.lha-redirect-target {
+	display: block;
+	font-size: 11px;
+	color: #50575e;
+	margin-top: 3px;
+	word-break: break-all;
+}
+
+.lha-redirect-target a {
+	color: #2271b1;
+	text-decoration: none;
+}
+
+.lha-redirect-target a:hover {
+	text-decoration: underline;
+}
+
+/* Link display */
+.lha-url-link {
+	color: #2271b1;
+	text-decoration: none;
+	font-family: monospace;
+	font-size: 12px;
+}
+
+.lha-url-link:hover {
+	text-decoration: underline;
+}
+
+.lha-key-code {
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 3px;
+	padding: 2px 6px;
+	font-size: 11px;
+	color: #2c3338;
+	font-family: monospace;
+	display: inline-block;
+	max-width: 100%;
+	word-break: break-all;
+}
+
+.lha-post-title {
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.lha-post-meta {
+	font-size: 11px;
+	color: #8c8f94;
+	display: block;
+	margin-top: 2px;
+}
+
+.lha-action-links {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 4px;
+}
+
+.lha-btn-check-single {
+	padding: 0 7px !important;
+	height: 26px !important;
+	line-height: 24px !important;
+	font-size: 11px !important;
+	border-radius: 4px !important;
+}
+
+.lha-edit-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 3px;
+	color: #2271b1;
+	text-decoration: none;
+	font-size: 11px;
+	height: 26px;
+	line-height: 24px;
+	padding: 0 6px;
+	border-radius: 4px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+}
+
+.lha-edit-link:hover {
+	color: #135e96;
+	background: #f0f0f1;
+	border-color: #8c8f94;
+}
+
+.lha-edit-link .dashicons {
+	font-size: 13px;
+	width: 13px;
+	height: 13px;
+	line-height: 13px;
+}
+
+/* Expandable Sources in Unique View */
+.lha-sources-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	font-size: 12px;
+}
+
+.lha-sources-list li {
+	margin-bottom: 4px;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.lha-sources-list li:last-child {
+	margin-bottom: 0;
+}
+
+.lha-empty-row {
+	text-align: center;
+	padding: 30px !important;
+	color: #646970;
+	font-style: italic;
+}
+
+/* Table Footer / Pagination */
+.lha-table-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 12px 16px;
+	background: #fafafa;
+	border-top: 1px solid #c3c4c7;
+}
+
+.lha-pagination-info {
+	font-size: 12px;
+	color: #646970;
+}
+
+.lha-pagination-controls {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.lha-page-number {
+	font-size: 13px;
+	font-weight: 600;
+	padding: 0 4px;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 782px) {
+	.lha-controls-grid {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.lha-select {
+		width: 100%;
+	}
+
+	.lha-control-actions {
+		margin-left: 0;
+		width: 100%;
+		flex-direction: column;
+	}
+
+	.lha-action-btn {
+		width: 100%;
+		justify-content: center;
+	}
+
+	.lha-metrics-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* ==========================================================================
+   Link Repair & Modal Styles
+   ========================================================================== */
+
+/* Repair & Action Buttons */
+.lha-btn-repair,
+.lha-btn-unlink,
+.lha-btn-quick-redirect,
+.lha-btn-repair-all,
+.lha-btn-unlink-all {
+	padding: 0 7px !important;
+	height: 26px !important;
+	line-height: 24px !important;
+	font-size: 11px !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	gap: 3px !important;
+}
+
+.lha-btn-repair {
+	border-color: #2271b1 !important;
+	color: #2271b1 !important;
+}
+
+.lha-btn-repair:hover {
+	background: #f0f6fc !important;
+	border-color: #135e96 !important;
+	color: #135e96 !important;
+}
+
+.lha-btn-quick-redirect {
+	background: #f0f6fc !important;
+	border-color: #72aee6 !important;
+	color: #185a9d !important;
+	font-weight: 500 !important;
+}
+
+.lha-btn-quick-redirect:hover {
+	background: #185a9d !important;
+	border-color: #185a9d !important;
+	color: #fff !important;
+}
+
+.lha-btn-unlink {
+	color: #b32d2e !important;
+	border-color: #e69a9b !important;
+}
+
+.lha-btn-unlink:hover {
+	background: #fcf0f1 !important;
+	border-color: #b32d2e !important;
+	color: #8a2424 !important;
+}
+
+.lha-btn-repair-all {
+	margin-right: 4px;
+}
+
+/* Modal Overlay & Container */
+.lha-modal-overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.65);
+	backdrop-filter: blur(2px);
+	z-index: 100050;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+	box-sizing: border-box;
+	animation: lhaFadeIn 0.15s ease-out;
+}
+
+@keyframes lhaFadeIn {
+	from { opacity: 0; }
+	to { opacity: 1; }
+}
+
+.lha-modal-container {
+	background: #ffffff;
+	border-radius: 8px;
+	width: 100%;
+	max-width: 620px;
+	box-shadow: 0 12px 36px rgba(0, 0, 0, 0.28), 0 0 0 1px rgba(0, 0, 0, 0.08);
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+	animation: lhaSlideUp 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes lhaSlideUp {
+	from { transform: translateY(18px); opacity: 0.8; }
+	to { transform: translateY(0); opacity: 1; }
+}
+
+/* Modal Header */
+.lha-modal-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 16px 20px;
+	background: #f6f7f7;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.lha-modal-title-wrap {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.lha-modal-icon {
+	color: #2271b1;
+	font-size: 22px;
+	width: 22px;
+	height: 22px;
+}
+
+.lha-modal-title {
+	margin: 0;
+	font-size: 16px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.lha-modal-close {
+	background: transparent;
+	border: none;
+	font-size: 24px;
+	line-height: 1;
+	cursor: pointer;
+	color: #646970;
+	padding: 0 4px;
+	border-radius: 4px;
+	transition: all 0.1s ease;
+}
+
+.lha-modal-close:hover {
+	color: #d63638;
+	background: #f0f0f1;
+}
+
+/* Modal Body */
+.lha-modal-body {
+	padding: 20px;
+	overflow-y: auto;
+	max-height: calc(85vh - 140px);
+}
+
+.lha-modal-notice {
+	padding: 10px 14px;
+	border-radius: 6px;
+	font-size: 13px;
+	margin-bottom: 16px;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.lha-modal-notice.notice-error {
+	background: #fcf0f1;
+	border: 1px solid #d63638;
+	color: #8a2424;
+}
+
+.lha-modal-notice.notice-success {
+	background: #edfaef;
+	border: 1px solid #46b450;
+	color: #135e26;
+}
+
+/* Context Box */
+.lha-modal-context-box {
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 12px 14px;
+	margin-bottom: 18px;
+}
+
+.lha-context-row {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	margin-bottom: 8px;
+	font-size: 12px;
+}
+
+.lha-context-row:last-child {
+	margin-bottom: 0;
+}
+
+.lha-context-label {
+	font-weight: 600;
+	color: #50575e;
+	min-width: 95px;
+	flex-shrink: 0;
+}
+
+.lha-context-val {
+	color: #1d2327;
+	word-break: break-word;
+}
+
+.lha-modal-code {
+	background: #ffffff;
+	border: 1px solid #c3c4c7;
+	padding: 3px 6px;
+	border-radius: 3px;
+	font-size: 11px;
+	word-break: break-all;
+	color: #2c3338;
+	max-width: 100%;
+}
+
+.lha-redirect-suggest-box {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 6px;
+	width: 100%;
+}
+
+.lha-code-suggest {
+	background: #eef7ee;
+	border-color: #a7d8b0;
+	color: #135e26;
+	font-weight: 600;
+}
+
+#lha-btn-use-redirect-target {
+	background: #135e26;
+	border-color: #135e26;
+	color: #ffffff;
+	padding: 0 8px;
+	font-size: 11px;
+	height: 24px;
+	line-height: 22px;
+}
+
+#lha-btn-use-redirect-target:hover {
+	background: #0f4b1e;
+	border-color: #0f4b1e;
+}
+
+#lha-btn-use-redirect-target .dashicons {
+	font-size: 12px;
+	width: 12px;
+	height: 12px;
+	vertical-align: middle;
+}
+
+/* Form Fields */
+.lha-form-field {
+	margin-bottom: 6px;
+}
+
+.lha-form-label {
+	display: block;
+	margin-bottom: 6px;
+	font-size: 13px;
+	color: #1d2327;
+}
+
+.lha-form-field input[type="text"],
+.lha-form-field input[type="url"] {
+	width: 100%;
+	padding: 7px 10px;
+	font-size: 13px;
+	border-radius: 4px;
+	border: 1px solid #8c8f94;
+	box-shadow: 0 0 0 transparent;
+	transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.lha-form-field input[type="text"]:focus,
+.lha-form-field input[type="url"]:focus {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+	outline: 2px solid transparent;
+}
+
+.lha-form-field .description {
+	margin-top: 6px;
+	font-size: 12px;
+	color: #646970;
+}
+
+/* Modal Footer */
+.lha-modal-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 14px 20px;
+	background: #f6f7f7;
+	border-top: 1px solid #dcdcde;
+}
+
+.lha-modal-actions-right {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.lha-modal-footer .button-link-delete {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 0 4px;
+	font-size: 12px;
+}
+
+/* Status Badges for Repaired and Unlinked */
+.lha-status-repaired {
+	background: #e7f3ff;
+	border: 1px solid #72aee6;
+	color: #185a9d;
+}
+
+.lha-status-unlinked {
+	background: #f0f0f1;
+	border: 1px solid #c3c4c7;
+	color: #646970;
+	text-decoration: line-through;
+}
+
+/* ==========================================================================
+   Database Persistence & Background Scan Styles
+   ========================================================================== */
+
+.lha-db-status-bar {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-left: auto;
+	flex-wrap: wrap;
+}
+
+.lha-db-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 5px 12px;
+	font-size: 12px;
+	color: #3c434a;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.lha-db-badge .dashicons {
+	color: #2271b1;
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+.lha-status-text-success {
+	color: #008a20;
+	font-weight: 600;
+}
+
+.lha-btn-highlight {
+	background: #2271b1 !important;
+	border-color: #2271b1 !important;
+	color: #ffffff !important;
+}
+
+.lha-btn-highlight .dashicons {
+	color: #ffffff !important;
+}
+
+.lha-btn-highlight:hover {
+	background: #135e96 !important;
+	border-color: #135e96 !important;
+	color: #ffffff !important;
+}
+
+.wp-core-ui .lha-wrap .lha-action-btn-icon,
+.wp-core-ui .lha-action-btn-icon,
+.lha-wrap .lha-action-btn-icon,
+.lha-action-btn-icon {
+	height: 42px !important;
+	width: 42px !important;
+	min-width: 42px !important;
+	max-width: 42px !important;
+	min-height: 42px !important;
+	max-height: 42px !important;
+	padding: 0 !important;
+	margin: 0 !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	border-radius: 6px !important;
+	box-sizing: border-box !important;
+	border: 1px solid #8c8f94 !important;
+	background: #ffffff !important;
+	color: #3c434a !important;
+	line-height: 1 !important;
+	font-size: 13px !important;
+	cursor: pointer;
+	overflow: hidden !important;
+	vertical-align: middle !important;
+	transition: all 0.15s ease-in-out;
+}
+
+.lha-action-btn-icon:hover {
+	border-color: #2271b1 !important;
+	color: #2271b1 !important;
+	background: #f0f6fc !important;
+}
+
+.lha-action-btn-icon.button-link-delete:hover,
+#lha-btn-clear-db:hover {
+	border-color: #d63638 !important;
+	color: #d63638 !important;
+	background: #fcf0f1 !important;
+}
+
+.wp-core-ui .lha-wrap .lha-action-btn-icon .dashicons,
+.wp-core-ui .lha-action-btn-icon .dashicons,
+.lha-wrap .lha-action-btn-icon .dashicons,
+.lha-action-btn-icon .dashicons {
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	font-size: 20px !important;
+	width: 20px !important;
+	height: 20px !important;
+	line-height: 1 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	vertical-align: middle !important;
+	flex-shrink: 0 !important;
+}
+
+.wp-core-ui .lha-wrap .lha-action-btn-icon .dashicons::before,
+.wp-core-ui .lha-action-btn-icon .dashicons::before,
+.lha-wrap .lha-action-btn-icon .dashicons::before,
+.lha-action-btn-icon .dashicons::before {
+	font-size: 20px !important;
+	width: 20px !important;
+	height: 20px !important;
+	line-height: 20px !important;
+	display: inline-block !important;
+	vertical-align: middle !important;
+	text-align: center !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.lha-bg-controls-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: #f0f6fc;
+	border: 1px solid #cce5ff;
+	border-radius: 6px;
+	padding: 10px 16px;
+	margin-top: 14px;
+	animation: lhaFadeIn 0.3s ease;
+}
+
+.lha-bg-status-col {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-weight: 500;
+	color: #185a9d;
+	font-size: 13px;
+}
+
+.lha-spin-icon {
+	animation: lhaSpin 1.2s linear infinite;
+	color: #2271b1;
+}
+
+@keyframes lhaSpin {
+	from { transform: rotate(0deg); }
+	to { transform: rotate(360deg); }
+}
+
+.lha-bg-actions-col {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.lha-bg-actions-col .button {
+	display: inline-flex !important;
+	align-items: center !important;
+	gap: 5px !important;
+	height: 30px !important;
+	line-height: 28px !important;
+	padding: 0 10px !important;
+	font-size: 12px !important;
+	font-weight: 500 !important;
+	border-radius: 4px !important;
+}
+
+.lha-bg-actions-col .dashicons {
+	font-size: 15px !important;
+	width: 15px !important;
+	height: 15px !important;
+	line-height: 1 !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	vertical-align: middle !important;
+}
+
+#lha-btn-cancel-scan {
+	color: #d63638 !important;
+	border-color: #f5c6cb !important;
+	background: #ffffff !important;
+}
+
+#lha-btn-cancel-scan:hover {
+	background: #fcf0f1 !important;
+	border-color: #d63638 !important;
+}
+
+#lha-btn-pause-scan,
+#lha-btn-resume-scan {
+	color: #2271b1 !important;
+	border-color: #72aee6 !important;
+	background: #ffffff !important;
+}
+
+#lha-btn-pause-scan:hover,
+#lha-btn-resume-scan:hover {
+	background: #f0f6fc !important;
+	border-color: #2271b1 !important;
+}
+
+.lha-modal-sm {
+	max-width: 520px;
+}
+
+.lha-checkbox-field {
+	margin-top: 16px;
+	padding: 10px 12px;
+	background: #f6f7f7;
+	border-radius: 4px;
+	border: 1px solid #dcdcde;
+}
+
+.lha-checkbox-field label {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	cursor: pointer;
+}
+
